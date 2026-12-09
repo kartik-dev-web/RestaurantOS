@@ -9,7 +9,7 @@
 ![Stripe](https://img.shields.io/badge/Stripe-Checkout%20(test%20mode)-635BFF?logo=stripe&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?logo=vercel&logoColor=white)
 
-**Live demo:** _add your Vercel URL here after deploying_
+**Live demo:** https://client-kartik-1036.vercel.app (sign in with one of the demo logins shown on the login page)
 
 <img src="docs/screenshots/landing.png" width="860" alt="Landing page">
 
